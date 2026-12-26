@@ -1,0 +1,982 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    font-family: "Open Sans", Arial, sans-serif;
+    color: #1d1d1f;
+    background: #fff;
+    overflow-x: hidden;
+}
+
+header {
+    width: 100%;
+    height: 48px;
+    background-color: white;
+}
+
+header nav {
+    width: 100%;
+    max-width: 1024px;
+    height: 100%;
+    margin: auto;
+    padding: 0 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+header nav div {
+    cursor: pointer;
+}
+
+header nav #text {
+    font-size: 12px;
+    font-weight: 400;
+    color: #333336;
+    white-space: nowrap;
+}
+
+header nav #text:hover {
+    text-decoration: underline;
+}
+
+header #apple {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 17px;
+    height: 20px;
+    object-fit: contain;
+}
+
+.search {
+    width: 17px;
+    height: 17px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.menu-icon {
+    display: none;
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.title {
+    width: 100%;
+    max-width: 1024px;
+    min-height: 265px;
+    margin: auto;
+    padding: 100px 22px 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+}
+
+.title h1 {
+    font-size:85px;
+    font-weight: 600;
+    letter-spacing: -3px;
+    line-height: 1;
+}
+
+.title h3 {
+    font-size:30px;
+    font-weight: 500;
+}
+
+.product-types {
+    width: 100%;
+    min-height: 230px;
+    padding: 20px 22px 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.products-holder {
+    width: 100%;
+    max-width: 470px;
+    min-height: 135px;
+    padding: 12px;
+    background: rgb(245, 242, 242);
+    border-radius: 40px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 12px;
+}
+
+.products-holder article {
+    min-width: 105px;
+    min-height: 105px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 9px;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.products-holder article img {
+    width: 65px;
+    height: 53px;
+    object-fit: contain;
+}
+
+.products-holder article p {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.products-holder .mac {
+    background: black;
+    color: white;
+}
+
+.products-holder .mac img {
+    filter: brightness(0) invert(1);
+}
+
+.products-holder .ipad,
+.products-holder .iphone {
+    background: transparent;
+    color:black;
+}
+
+
+.availability-holder {
+    width: 100%;
+    min-height: 620px;
+    padding: 75px 20 90px;
+    background: #f5f5f7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 65px;
+}
+
+.availability-title {
+    width: 80%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.availability-title h2 {
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    line-height: 1.15;
+}
+
+.availability-title p {
+    font-size: 17px;
+    font-weight: 400;
+    color: #6e6e73;
+    line-height: 1.5;
+}
+
+.availability {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 38px;
+    padding: 0 max(25px, calc((100% - 1100px) / 2));
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.availability::-webkit-scrollbar {
+    display: none;
+}
+
+.product-series {
+    flex: 0 0 245px;
+    min-width: 0;
+    min-height: 360px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+    scroll-snap-align: start;
+}
+
+.product-series img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    margin-bottom: 5px;
+}
+
+.product-series img.larger-img {
+    width: 110%;
+    height: 190px;
+    object-fit: contain;
+}
+
+.product-series h4 {
+    font-size: 21px;
+    font-weight: 600;
+    line-height: 1.3;
+    letter-spacing: -0.5px;
+}
+
+.product-series p {
+    max-width: 240px;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #6e6e73;
+}
+
+.product-series .bold-p {
+    font-weight: 600;
+    color: #1d1d1f;
+    margin-bottom: -8px;
+}
+
+.space-card {
+    display: none;
+}
+
+.dots {
+    width: 100%;
+    min-height: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.dots div {
+    width: 11px;
+    height: 11px;
+    border-radius: 50%;
+}
+
+.dots .d1 {
+    background: #b8a18b;
+}
+
+.dots .d2 {
+    background: #e8b9c2;
+}
+
+.dots .d3 {
+    background: #e6cf65;
+}
+
+.dots .d4 {
+    background: #8799c4;
+}
+
+.apple-resellers {
+    width: 100%;
+    min-height: 550px;
+    padding: 85px 22px 100px;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+}
+
+.top-part {
+    width: 100%;
+    max-width: 1024px;
+    text-align: center;
+}
+
+.top-part h1 {
+    font-size: clamp(30px, 3.5vw, 42px);
+    font-weight: 600;
+    letter-spacing: -1.3px;
+    color: #1d1d1f;
+}
+
+.aside {
+    width: 100%;
+    max-width: 850px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.second-part1,
+.second-part2 {
+    width: 100%;
+    min-width: 0;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 22px;
+    background: #f5f5f7;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.second-part1:hover,
+.second-part2:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.08);
+}
+
+.top-div,
+.top-div2 {
+    width: 100%;
+    height: 245px;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+}
+
+.top-div img,
+.top-div2 img {
+    width: 85%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.top-div2 {
+    background: rgba(15, 15, 15, 0.753);
+}
+
+.bottom-div,
+.bottom-div2 {
+    width: 100%;
+    min-height: 105px;
+    padding: 18px 25px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 10px;
+    background: #f5f5f7;
+}
+
+.bottom-div h2,
+.bottom-div2 h2 {
+    font-size: 27px;
+    font-weight: 600;
+    color: #1d1d1f;
+}
+
+.bottom-div h4,
+.bottom-div2 h4 {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    font-size: 15px;
+    font-weight: 400;
+    color: #06c;
+}
+
+#arrow {
+    width: 12px;
+    height: 12px;
+    object-fit: contain;
+}
+
+.near-you {
+    width: 100%;
+    min-height: 320px;
+    padding: 85px 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f5f7;
+}
+
+.first-area {
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 18px;
+}
+
+.first-area h1 {
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 600;
+    letter-spacing: -1.2px;
+    color: #1d1d1f;
+}
+
+.first-area p {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #6e6e73;
+}
+
+.first-area button {
+    width: auto;
+    min-width: 130px;
+    min-height: 42px;
+    margin-top: 5px;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 25px;
+    background: #0071e3;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.first-area button:hover {
+    background: #0077ed;
+}
+
+
+.foot-section {
+    width: 100%;
+    padding: 35px 0 25px;
+    background: #f5f5f7;
+    color: #6e6e73;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.foot-section > p {
+    width: 78%;
+    max-width: 1000px;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.foot-section hr {
+    width: 78%;
+    max-width: 1000px;
+    border: none;
+    border-top: 1px solid #d2d2d7;
+}
+
+.last-section {
+    width: 78%;
+    max-width: 1000px;
+    padding: 5px 0;
+}
+
+.last-section span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+}
+
+.last-section img {
+    width: 14px;
+    height: 16px;
+    object-fit: contain;
+}
+
+.last-section #apple {
+    width: 14px;
+    height: 16px;
+}
+
+
+.div-section {
+    width: 78%;
+    max-width: 1000px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+    padding: 10px 0 20px;
+}
+
+.div-section > div {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 11px;
+}
+
+.div-section b {
+    font-size: 12px;
+    font-weight: 600;
+    color: #1d1d1f;
+}
+
+.div-section span {
+    font-size: 12px;
+    line-height: 1.5;
+    color: #424245;
+    cursor: pointer;
+}
+
+.div-section span:hover {
+    text-decoration: underline;
+}
+
+
+.spa1 {
+    width: 78%;
+    max-width: 1000px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 12px;
+    color: #6e6e73;
+}
+
+.spa1 a {
+    color: #06c;
+    text-decoration: none;
+}
+
+.spa1 a:hover {
+    text-decoration: underline;
+}
+
+.last-part {
+    width: 78%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 11px;
+}
+
+.spa2,
+.spa3,
+.spa4 {
+    font-size: 11px;
+}
+
+.spa3 {
+    cursor: pointer;
+}
+
+.spa3:hover,
+.spa4:hover {
+    text-decoration: underline;
+}
+
+.spa4 {
+    margin-left: auto;
+}
+
+@media screen and (max-width: 900px) {
+
+    header nav {
+        gap: 18px;
+        padding: 0 25px;
+    }
+
+    header nav #text {
+        font-size: 11px;
+    }
+
+    .icons {
+        gap: 18px;
+    }
+
+    .title {
+        padding-left: 6%;
+    }
+
+    .availability-holder {
+        gap: 50px;
+    }
+
+    .availability-title {
+        width: 88%;
+    }
+
+    .availability {
+        gap: 30px;
+        padding: 0 35px;
+    }
+
+    .product-series {
+        flex-basis: 230px;
+    }
+
+    .product-series img {
+        height: 175px;
+    }
+
+    .apple-resellers {
+        padding: 70px 25px;
+    }
+
+    .aside {
+        max-width: 750px;
+    }
+
+    .second-part1,
+    .second-part2 {
+        min-height: 320px;
+    }
+
+    .top-div,
+    .top-div2 {
+        height: 220px;
+    }
+
+    .foot-section > p,
+    .foot-section hr,
+    .last-section,
+    .div-section,
+    .spa1,
+    .last-part {
+        width: 88%;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    header {
+        height: 48px;
+    }
+
+    header nav {
+        padding: 0 22px;
+        justify-content: space-between;
+    }
+
+    header nav #text {
+        display: none;
+    }
+
+    .icons {
+        margin: 0;
+        gap: 23px;
+    }
+
+    .search {
+        width: 17px;
+        height: 17px;
+    }
+
+    .menu-icon {
+        display: block;
+    }
+
+    .title {
+        min-height: 225px;
+        padding: 105px 22px 25px;
+        gap: 12px;
+    }
+
+    .title h1 {
+        font-size: 42px;
+        letter-spacing: -2px;
+    }
+
+    .title h3 {
+        font-size: 17px;
+        line-height: 1.4;
+    }
+
+
+
+    .product-types {
+        min-height: 175px;
+        padding: 15px 18px 45px;
+    }
+
+    .products-holder {
+        max-width: 390px;
+        min-height: 115px;
+        padding: 8px;
+        gap: 5px;
+        border-radius: 18px;
+    }
+
+    .products-holder article {
+        min-width: 85px;
+        min-height: 95px;
+        gap: 8px;
+    }
+
+    .products-holder article img {
+        width: 55px;
+        height: 45px;
+    }
+
+    .products-holder article p {
+        font-size: 12px;
+    }
+
+
+    .availability-holder {
+        min-height: auto;
+        padding: 55px 0 65px;
+        gap: 40px;
+    }
+
+    .availability-title {
+        width: auto;
+        margin: 0 22px;
+        gap: 10px;
+    }
+
+    .availability-title h2 {
+        font-size: 29px;
+        letter-spacing: -1px;
+        line-height: 1.2;
+    }
+
+    .availability-title p {
+        font-size: 14px;
+    }
+
+    .availability {
+        gap: 25px;
+        padding: 0 22px;
+        scroll-padding-left: 22px;
+    }
+
+    .product-series {
+        flex: 0 0 245px;
+        min-height: 335px;
+        gap: 13px;
+    }
+
+    .product-series img,
+    .product-series img.larger-img {
+        height: 165px;
+    }
+
+    .product-series h4 {
+        font-size: 20px;
+    }
+
+    .product-series p {
+        font-size: 13px;
+    }
+
+    .dots div {
+        width: 10px;
+        height: 10px;
+    }
+
+    .apple-resellers {
+        min-height: auto;
+        padding: 65px 18px 75px;
+        gap: 32px;
+    }
+
+    .top-part h1 {
+        font-size: 29px;
+        letter-spacing: -0.8px;
+    }
+
+    .aside {
+        max-width: 420px;
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .second-part1,
+    .second-part2 {
+        min-height: 300px;
+    }
+
+    .top-div,
+    .top-div2 {
+        height: 200px;
+        padding: 25px;
+    }
+
+    .bottom-div,
+    .bottom-div2 {
+        min-height: 100px;
+        padding: 16px 22px;
+    }
+
+    .bottom-div h2,
+    .bottom-div2 h2 {
+        font-size: 24px;
+    }
+
+
+    .near-you {
+        min-height: 280px;
+        padding: 65px 20px;
+    }
+
+    .first-area {
+        gap: 15px;
+    }
+
+    .first-area h1 {
+        font-size: 30px;
+        letter-spacing: -0.8px;
+    }
+
+    .first-area p {
+        font-size: 15px;
+    }
+
+    .first-area button {
+        min-height: 40px;
+    }
+
+
+    .foot-section {
+        padding: 30px 0 25px;
+        gap: 18px;
+    }
+
+    .foot-section > p,
+    .foot-section hr,
+    .last-section,
+    .div-section,
+    .spa1,
+    .last-part {
+        width: calc(100% - 40px);
+    }
+
+    .foot-section > p {
+        font-size: 11px;
+    }
+
+    .last-section span {
+        font-size: 11px;
+    }
+
+    .div-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 30px 20px;
+    }
+
+    .div-section > div {
+        gap: 10px;
+    }
+
+    .div-section b {
+        font-size: 12px;
+    }
+
+    .div-section span {
+        font-size: 11px;
+    }
+
+    .spa1 {
+        font-size: 11px;
+    }
+
+    .last-part {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .spa2,
+    .spa3,
+    .spa4 {
+        font-size: 10px;
+    }
+
+    .spa4 {
+        margin-left: 0;
+    }
+}
+
+
+@media screen and (max-width: 380px) {
+
+    .title {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .title h1 {
+        font-size: 37px;
+    }
+
+    .title h3 {
+        font-size: 15px;
+    }
+
+    .products-holder article {
+        min-width: 75px;
+    }
+
+    .products-holder article img {
+        width: 48px;
+        height: 42px;
+    }
+
+    .availability-title {
+        margin: 0 18px;
+    }
+
+    .availability-title h2 {
+        font-size: 26px;
+    }
+
+    .availability {
+        padding: 0 18px;
+    }
+
+    .product-series {
+        flex-basis: 225px;
+    }
+
+    .top-part h1 {
+        font-size: 26px;
+    }
+
+    .first-area h1 {
+        font-size: 27px;
+    }
+
+    .div-section {
+        column-gap: 12px;
+    }
+}
